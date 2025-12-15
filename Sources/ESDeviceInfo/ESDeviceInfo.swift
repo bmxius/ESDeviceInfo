@@ -1,17 +1,17 @@
 import UIKit
 
-struct DeviceVersion {
+public struct DeviceVersion {
     let major: Int
     let minor: Int
 }
 
-struct OSVersion {
+public struct OSVersion {
     let major: Int
     let minor: Int
     let patch: Int
 }
 
-enum DeviceFamily: Int, CaseIterable {
+public enum DeviceFamily: Int, CaseIterable {
     case unknown
     case iPhone
     case iPad
@@ -107,9 +107,11 @@ public final class ESDeviceInfo: CustomStringConvertible {
     
     let rawSystemInfoString: String
     let deviceVersion: DeviceVersion
-    let family: DeviceFamily
+    
+    public let family: DeviceFamily
     let model: DeviceModel
-    let modelString: String
+    public let modelString: String
+    
     let displayInfo: DisplayInfo
     var osVersion: OSVersion?
     let physicalMemory: Double // in bytes
