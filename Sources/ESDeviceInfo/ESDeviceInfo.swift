@@ -56,6 +56,7 @@ enum DeviceModel: Int {
     case iPhone14, iPhone14Plus, iPhone14Pro, iPhone14ProMax
     case iPhone15, iPhone15Plus, iPhone15Pro, iPhone15ProMax
     case iPhone16, iPhone16Plus, iPhone16Pro, iPhone16ProMax, iPhone16e
+    case iPhone17, iPhone17Air, iPhone17Pro, iPhone17ProMax
     
     // iPad
     case iPad1, iPad2, iPad3, iPad4
