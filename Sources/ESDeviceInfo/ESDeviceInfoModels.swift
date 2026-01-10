@@ -62,7 +62,14 @@ extension ESDeviceInfo {
             [16,4]: (.iPhone16Plus, "iPhone 16 Plus", .inch6p7, 458),
             [17,1]: (.iPhone16Pro, "iPhone 16 Pro", .inch6p3, 460),
             [17,2]: (.iPhone16ProMax, "iPhone 16 Pro Max", .inch6p9, 460),
-            [17,5]: (.iPhone16, "iPhone 16e", .inch6p1, 460)
+            [17,5]: (.iPhone16, "iPhone 16e", .inch6p1, 460),
+            
+            [18,3]: (.iPhone17, "iPhone 17", .inch6p1, 460),
+            [18,4]: (.iPhone17Air, "iPhone Air", .inch6p7, 458),
+            [18,1]: (.iPhone17Pro, "iPhone 17 Pro", .inch6p3, 460),
+            [18,2]: (.iPhone17ProMax, "iPhone 17 Pro Max", .inch6p9, 460),
+            
+            
         ],
         "iPad": [
             [1,1]: (.iPad1,          "iPad 1",               .inch9p7, 132),
